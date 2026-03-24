@@ -11,8 +11,20 @@ int main()
         result = a + b; 
         break;
     case 2:
-        // тут буде віднімання
-        break;  
+        result = a - b;
+        break;
+    case 3:
+        result = a * b;
+        break;
+    case 4:
+        if (b != 0) {
+            result = (double)a / b; 
+        } else {
+            cout << "Помилка: ділення на нуль!";
+            return 1;
+        }
+        break;
+    default:
+        cout << "Невірний оператор!";
+        return 1;
   }
-  cout << "Результат = " << result;
-}
